@@ -20,7 +20,7 @@
 
 </p>
  <!-- Technologies -->
-<table align="center">
+<!-- <table align="center">
   <tr>
     <td align="center" width="200">
         <img src="/icons/html.png" width="60" />
@@ -91,7 +91,7 @@
     </td>
 
   </tr>
-</table>
+</table> -->
 <p align="center">
         <!-- Social Links -->
         Find me on
