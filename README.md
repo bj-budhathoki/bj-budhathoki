@@ -14,7 +14,7 @@
         <samp>
                 「 I'm a software developer from <b>Nepal🇳🇵</b>」
                 <br>
-                「 Focused on creating impactful web/mobile applications with the following tech stack</b> 」
+                「 Focused on creating impactful web/mobile applications with the new cutting-edge tech stack (React, Node, TypeScript)</b> 」
                 <br>
         </samp>
 
